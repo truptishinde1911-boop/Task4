@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    font-family: "Times New Roman";
+    background-color: #f9fbff;
+    color: #333;
+}
+
+
+.header {
+    background-color: #9b2b36;
+    color: white;
+    padding: 30px 10px;
+    text-align: center;
+}
+
+
+.profile-section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+
+.profile {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 3px solid #a53a4c;
+    margin-bottom: 20px;
+}
+
+
+.about,
+.skills {
+    background-color: #eef4fa;
+    padding: 50px 20px;
+}
+
+
+h2 {
+    color: #a53a3a;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #7a2b2b;
+    margin-top: 25px;
+    text-align: center;
+}
+
+
+p {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 0 ;
+    text-align: left;
+}
+
+
+.about {
+    background-color: #eef4fa;   
+    padding: 50px 20px;
+    text-align: center;
+}
+
+
+.hello-text {
+    font-size: 20px;
+    color: #3a7ca5;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
